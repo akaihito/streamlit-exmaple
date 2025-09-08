@@ -94,6 +94,10 @@
 
 ---
 
+## 改善案（課題3）
+
+夏休み課題の改善案は [improvement.md](./improvement.md) に記載しています。
+
 
 
 
